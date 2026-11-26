@@ -1,43 +1,30 @@
-**🍽️ Projeto Prattus**
+# 🍽️ Prattus
 
-Prattus é um sistema web em desenvolvimento que tem como objetivo gerar cardápios digitais com QR Code para bares e restaurantes. Com ele, os clientes poderão acessar o cardápio de forma prática e moderna apenas escaneando um QR Code, reduzindo o contato físico e agilizando pedidos.
+> 🚧 **Em fase de planejamento** — o repositório ainda contém só a estrutura inicial.
 
-**👨‍💻 Desenvolvedores**
+Prattus é um sistema web para gerar **cardápios digitais com QR Code** para bares e restaurantes. O cliente escaneia o código na mesa e acessa o cardápio no celular, sem cardápio físico e com pedidos mais rápidos.
 
-Rômulo Matheus
+## Objetivos
 
-Julio Vinicios 
+- Gerar cardápios digitais acessíveis por QR Code.
+- Permitir que o estabelecimento atualize itens e preços com facilidade.
+- Gerar um QR Code para cada mesa.
+- (Futuro) Estatísticas de acessos e pedidos.
 
-**🛠 Tecnologias Previstas**
+## Tecnologias previstas
 
-HTML5 & CSS3 – Estrutura e estilização do front-end
+- **Front-end:** HTML, CSS e JavaScript
+- **Back-end:** Node.js
+- **Banco de dados:** PostgreSQL / Supabase
 
-JavaScript – Funcionalidades interativas e geração de QR Code
+## Próximos passos
 
-PHP / Node.js – Backend para lógica e gerenciamento de dados (a definir)
+- [ ] Estruturar o front-end do cardápio
+- [ ] Gerar QR Codes automaticamente
+- [ ] Criar o back-end para itens, categorias e pedidos
+- [ ] Testar o protótipo no navegador
 
-Banco de Dados – MySQL ou Firebase (a definir)
+## Desenvolvedores
 
-**🎯 Objetivo do Projeto**
-
-Criar cardápios digitais acessíveis via QR Code
-
-Permitir atualização fácil de itens e preços
-
-Melhorar a experiência do cliente e otimizar o atendimento
-
-Fornecer estatísticas de acessos e pedidos (versão futura)
-
-**🔜 Próximos Passos**
-
-Estruturar o front-end inicial do cardápio
-
-Implementar geração automática de QR Codes para cada mesa ou cliente
-
-Criar backend para armazenar itens, categorias e pedidos
-
-Testar protótipo funcional em navegador
-
-📌 Licença
-
-Projeto pessoal em desenvolvimento.
+- [Rômulo Matheus](https://github.com/romulomatheusilva)
+- Julio Vinicios
